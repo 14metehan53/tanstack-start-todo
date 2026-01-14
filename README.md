@@ -1,5 +1,11 @@
 Welcome to your new TanStack app! 
 
+<img width="1366" height="641" alt="image" src="https://github.com/user-attachments/assets/194a5caf-d189-46a2-a52f-c05088102c40" />
+<img width="1366" height="641" alt="image" src="https://github.com/user-attachments/assets/01f932b7-68c5-48f3-8202-d9ca59931196" />
+<img width="1366" height="641" alt="image" src="https://github.com/user-attachments/assets/12e4ed09-1f86-4a2e-a430-d92e2558ca0c" />
+<img width="1366" height="641" alt="image" src="https://github.com/user-attachments/assets/b9cbd0ca-9466-43fd-b8e2-2bbd9ae3c002" />
+
+
 # Getting Started
 
 To run this application:
